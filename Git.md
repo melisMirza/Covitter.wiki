@@ -2,10 +2,29 @@
 
 Git is an open source distributed version control system. As seen on figure below (from: https://greenido.wordpress.com/2014/08/03/git-101-part-2-a-bit-more-advance-commands/), there is a remote repository and there are local workspaces of developers. Git allows the original version of the code to be kept on a remote, central repository. Developers can "clone" this code, with its history, and work in isolation. When their work is ready they can merge it to the remote repository and open it to the use of everyone.
 
-A very important feature of Git is the way it allows developers to see repository's history. One can see all the changes made in detail and reach the code at a certain point in history. Its efficiency comes from its approach to data. It does not store all the code, every files, at every point. A snapshot is created instead and a reference to that snapshot is stored. An unchanged file is not stored again and again, only a link to that is preserved. 
+A very important feature of Git is the way it allows developers to see repository's history. One can see all the changes made in detail and reach the code at a certain point in history. Its efficiency comes from its approach to data. It does not store all the code, every file, at every point. A snapshot is created instead and a reference to that snapshot is stored. An unchanged file is not stored again and again, only a link to that is preserved. 
 
 ![Remote and Local Repositories](https://greenido.files.wordpress.com/2013/07/git-local-remote.png?w=696&h=570)
 
+# Creating A Git Repository
+
+By following the steps, you can create a git repository.
+
+**1.** Inside the folder containing the code execute: `git init`
+
+**2.** Stage your changes (this adds everything in the directory, specific files can be staged by replacing "all" with the file name: `git add --all` 
+
+**3.** Commit changes to the local repository. Here a meaningful commit message should be entered: `git commit -m "first commit"`
+
+**4.** Push all changes on local repository to central/remote repository: `git push`
+
+It is beneficial to make constant commits to the local repository.
+
+
+
+You can also clone an existing repository to your workspace by `git clone <repository-url>`. Following steps are from 2-4 for the rest of the changes. 
+
+You may use `git pull` to get the latest version of a repository to your workspace. `git fetch` will synchronize local repository with remote repository.
 
 # Branching
 
