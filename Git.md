@@ -6,7 +6,7 @@ A very important feature of Git is the way it allows developers to see repositor
 
 ![Remote and Local Repositories](https://greenido.files.wordpress.com/2013/07/git-local-remote.png?w=696&h=570)
 
-(*Source:* https://greenido.wordpress.com/2014/08/03/git-101-part-2-a-bit-more-advance-commands)
+*(Source: https://greenido.wordpress.com/2014/08/03/git-101-part-2-a-bit-more-advance-commands)*
 
 
 
