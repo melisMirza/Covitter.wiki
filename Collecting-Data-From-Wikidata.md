@@ -31,8 +31,11 @@ If the entity's id is not known, the title can be searched by the following API.
 
 In the response, list of id's are at ["entities"]. Description, aliases, claims and sitelinks can also be found in the response. To filter among these, "props" parameter can be used. 
 
+Another api for similar purpose is:
 
+`https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&search=covid&language=en`
 
+In the response related titles are returned as a list with minimal detail. 
 
 ## Some Useful Websites
 
