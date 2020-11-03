@@ -9,7 +9,7 @@ A very important feature of Git is the way it allows developers to see repositor
 *(Source: https://greenido.wordpress.com/2014/08/03/git-101-part-2-a-bit-more-advance-commands)*
 
 
-
+For complete list of commands, first place to look: https://git-scm.com/docs/git#_git_commands
 
 # Creating A Git Repository
 
