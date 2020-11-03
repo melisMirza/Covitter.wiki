@@ -6,6 +6,10 @@ A very important feature of Git is the way it allows developers to see repositor
 
 ![Remote and Local Repositories](https://greenido.files.wordpress.com/2013/07/git-local-remote.png?w=696&h=570)
 
+
+
+
+
 # Creating A Git Repository
 
 By following the steps, you can create a git repository.
@@ -14,17 +18,16 @@ By following the steps, you can create a git repository.
 
 **2.** Stage your changes (this adds everything in the directory, specific files can be staged by replacing "all" with the file name: `git add --all` 
 
-**3.** Commit changes to the local repository. Here a meaningful commit message should be entered: `git commit -m "first commit"`
+**3.** Commit changes to the local repository. Here a meaningful commit message should be entered: `git commit -m "first commit"` It is beneficial to make constant commits to the local repository.
 
 **4.** Push all changes on local repository to central/remote repository: `git push`
-
-It is beneficial to make constant commits to the local repository.
-
 
 
 You can also clone an existing repository to your workspace by `git clone <repository-url>`. Following steps are from 2-4 for the rest of the changes. 
 
 You may use `git pull` to get the latest version of a repository to your workspace. `git fetch` will synchronize local repository with remote repository.
+
+
 
 # Branching
 
