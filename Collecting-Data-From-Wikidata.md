@@ -1,3 +1,26 @@
+Data can be collected from Wikidata both by api calls and SPARQL queries over wikidata.org. 
+
+# SPARQL Queries
+
+In SPARQL the queries are formed by using ID's and prefixes. For example, to obtain the entries which are "instance(s) of" "disease" we use the entity's ID for disease that is "Q12136" and the entity prefix "wd" combined with ID for "instance of" that is P31 and the property prefix "wdt".
+
+`SELECT ?item ?itemLabel `
+
+`    WHERE `
+
+`    {`
+
+`          ?item wdt:P31 wd:Q12136.`
+
+`          SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }`
+
+`    }`
+
+This query return each entry in database which is a disease. Instead of using wikidata's interface, queries can be sent over API's as well. For query the above, the following URL will return the same response in Json format.
+
+`https://query.wikidata.org/sparql?format=json&query=%23Diseases%0ASELECT%20%3Fitem%20%3FitemLabel%20%0AWHERE%20%0A%7B%0A%20%20%3Fitem%20wdt%3AP31%20wd%3AQ12136.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22%5BAUTO_LANGUAGE%5D%2Cen%22.%20%7D%0A%7D`
+
+
 ## Meanings Of Prefixes
 
 * wd: <http://www.wikidata.org/entity/>
@@ -20,7 +43,9 @@
 
 * bd: <http://www.bigdata.com/rdf#>
 
+# API CALLS
 
+Data can be obtained from API calls as well. Detailed responses can on entries can be accessed.
 ## Sample API Calls:
 
 * **Searching With A Title:**
