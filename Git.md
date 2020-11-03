@@ -9,7 +9,7 @@ A very important feature of Git is the way it allows developers to see repositor
 
 # Branching
 
-The default branch in git is "main" (then "master"). Developers may create feature branched for specific developments. Branching means creating a pointer to the commit the branch is created from (if not specific the last commit of the original branch).
+The default branch in git is "main" (then "master"). Developers may create feature branched for specific developments. Branching means creating a pointer to the commit the branch is created from (if not specified, the last commit of the original branch).
 
 The basic commands are: 
 
