@@ -7,5 +7,16 @@ A very important feature of Git is the way it allows developers to see repositor
 ![Remote and Local Repositories](https://greenido.files.wordpress.com/2013/07/git-local-remote.png?w=696&h=570)
 
 
-# Basic Commands
+# Branching
 
+The default branch in git is "main" (then "master"). Developers may create feature branched for specific developments. Branching means creating a pointer to the commit the branch is created from (if not specific the last commit of the original branch).
+
+The basic commands are: 
+
+**Create a branch:** `git branch <branch-name>`
+
+**Switch to the branch:** `git checkout <branch-name>`
+
+**Create and checkout a branch:** `git checkout –b <branch-name>`
+
+**Delete a branch:** `git branch -d <branch-name>`
