@@ -55,5 +55,8 @@ In the response related titles are returned as a list with minimal detail.
 
 ## Some Useful Websites
 
-* https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities
+* Get Entity Feature: https://www.wikidata.org/w/api.php?action=help&modules=wbgetentities
 * Wikidata Property List: https://www.wikidata.org/wiki/Q18616576
+* Prefixes: https://en.wikibooks.org/wiki/SPARQL/Prefixes
+* Query Manual: https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual
+* SPARQL Tutorial: https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
