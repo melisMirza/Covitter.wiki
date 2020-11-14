@@ -1,3 +1,3 @@
 ## Twitter API
 
-WOEIDs: https://www.findmecity.com/index.html
+WOEIDs: https://www.findmecity.com/index.html (Global: 1)
