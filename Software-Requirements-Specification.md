@@ -29,7 +29,7 @@ When the application opens, the user is presented with the analysis of the prior
 
 On the top of the page there is the calendar and the location options. Once the analysis is complete, the data outputs are on concurrency graph, a chart for sentiment analysis results and a frequency graph for words. Also, on the left side, there will be the trending topics of the day and the headlines of events from that day to make a better sense of the results. Finally, a summary of posts (date,text, sentiment result, retweets/likes..) will be presented on a  table. The results will be available for export if desired. 
  
-![mockup](https://i.hizliresim.com/TDiEnW.png)
+![mockup](https://github.com/melisMirza/SWE573_project/blob/main/mockup.png)
 
 
 
