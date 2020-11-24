@@ -2,26 +2,37 @@ This application aims to make a social network analysis over COVID-19 posts on T
 
 ## Functional Requirements
 
-* Tweets related to COVID-19 should be analyzed. 
-* User should be able to choose the time interval for analysis.
-* Application should stream data from Twitter API.
-* A sentiment analysis is performed to the collected data. 
-* Most common words in all tweets should be visualized.
-* Concurrency graph should be created.  
-* User information and profiles should not be disclosed on the app.
+1. Tweets related to COVID-19 should be analyzed. 
+2. User profiles should be kept.
+2.1 Users must login to system before accessing anything.
+2.2 Profiles should be password protected.
+2.3 A valid e-mail address must be provided.
+3. User should be able to choose the time interval for analysis.
+4. Application should stream data from Twitter API.
+5. Collected data must be analyzed and results must be presented to user.
+5.1 A sentiment analysis is performed.
+5.1.1 Results should be positive/negative/neutral.
+5.1.2 Results should be visualized on the page.
+6. Most common words in all tweets should be determined.
+6.1 Stop words must be excluded from the results.
+6.2 Results should be visualized on the page.
+7. Concurrency graph should be created.  
+7.1 Only entities that can be extracted from the posts should be considered.
+7.2 Results should be shown as a network on the page.
+8. User information and profiles of the posters should not be disclosed on the app.
 
 ## Non-functional Requirements
 
-* The application must be a web application.
-* The data source must be the Twitter API.
-* GitHub must be must for version control.
-* GitHub Wiki must be used for documentation.
-* Python must be used as the programming language.
-* Django must be used as the web framework.
-* PostgreSQL must be used for relational database needs.
-* MongoDB must be used as the NoSQL database, for the unstructured / semi-structured data.
-* The application should be containerized, using Docker. 
-* TagMe should be entity linking.
+1. The application must be a web application.
+2. The data source must be the Twitter API.
+3. GitHub must be must for version control.
+4. GitHub Wiki must be used for documentation.
+5. Python must be used as the programming language.
+6. Django must be used as the web framework.
+7. PostgreSQL must be used for relational database needs.
+8. MongoDB must be used as the NoSQL database, for the unstructured / semi-structured data.
+9. The application should be containerized, using Docker. 
+10. TagMe should be entity linking.
 
 ## Scenarios and Mockups
 
