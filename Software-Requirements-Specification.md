@@ -34,7 +34,7 @@ Firstly, the user will need to login, as shown on Figure 1. Username and passwor
 If they are a new user, they will need to sign up from the screen on Figure 2. The user will be asked to choose a username and password, give a valid e-mail address and give their preference on whether they want daily mails or not. 
 
 ![login](https://github.com/melisMirza/SWE573_project/blob/main/Visuals/mockup_signup.PNG)
-                                              _Figure 2: Sign up page._
+                                              _Figure2:Sign up page._
 
 
 When the application opens, the user is presented with the analysis of the prior day. The user than may choose a different time interval and location for the analysis. The available locations will be Turkey and United States. The content of the analysis is the same for both the opening screen and the screen for the selected time interval.
