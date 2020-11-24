@@ -4,21 +4,27 @@ This application aims to make a social network analysis over COVID-19 posts on T
 
 1. Tweets related to COVID-19 should be analyzed. 
 2. User profiles should be kept.
-2.1 Users must login to system before accessing anything.
-2.2 Profiles should be password protected.
-2.3 A valid e-mail address must be provided.
+	> 2.1 Users must login to system before accessing anything.
+
+	> 2.2. Profiles should be password protected.
+
+	> 2.3. A valid e-mail address must be provided.
 3. User should be able to choose the time interval for analysis.
 4. Application should stream data from Twitter API.
 5. Collected data must be analyzed and results must be presented to user.
-5.1 A sentiment analysis is performed.
-5.1.1 Results should be positive/negative/neutral.
-5.1.2 Results should be visualized on the page.
+	> 5.1 A sentiment analysis is performed.
+
+	> 5.2 Results should be positive/negative/neutral.
+
+	> 5.3 Results should be visualized on the page.
 6. Most common words in all tweets should be determined.
-6.1 Stop words must be excluded from the results.
-6.2 Results should be visualized on the page.
+	> 6.1 Stop words must be excluded from the results.
+
+	> 6.2 Results should be visualized on the page.
 7. Concurrency graph should be created.  
-7.1 Only entities that can be extracted from the posts should be considered.
-7.2 Results should be shown as a network on the page.
+	> 7.1 Only entities that can be extracted from the posts should be considered.
+
+	> 7.2 Results should be shown as a network on the page.
 8. User information and profiles of the posters should not be disclosed on the app.
 
 ## Non-functional Requirements
