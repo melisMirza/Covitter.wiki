@@ -3,5 +3,5 @@
 WOEIDs: https://www.findmecity.com/index.html (Global: 1)
 
 
-## MONGO DB
+## Mongo DB
 Python Basics: https://www.mongodb.com/blog/post/getting-started-with-python-and-mongodb
