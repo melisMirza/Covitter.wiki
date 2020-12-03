@@ -6,5 +6,6 @@
 
 4. Create a view for polls app at .../testsite/polls/views.py 
 5. Add the view to the urlpatterns of the app at .../testsite/polls/urls.py 
-6. Add the polls app to at Installed Apps list .../testsite/testsite/settings.py 
-7. Add app urls to site urls by adding "path('polls/', include('polls.urls')" to urlpatterns list at .../testsite/testsite/urls.py 
+6. Add the "polls" app to at Installed Apps list .../testsite/testsite/settings.py 
+7. Set time zone to Europe/Istanbul at .../testsite/testsite/settings.py 
+8. Add app urls to site urls by adding "path('polls/', include('polls.urls')" to urlpatterns list at .../testsite/testsite/urls.py 
