@@ -12,3 +12,5 @@ Python Basics: https://www.mongodb.com/blog/post/getting-started-with-python-and
 Official Tutorial: https://docs.djangoproject.com/en/3.1/intro/tutorial01/
 
 Video Playlist: https://www.youtube.com/watch?v=FNQxxpM1yOs&list=PLQVvvaa0QuDeA05ZouE4OzDYLHY-XH-Nd&ab_channel=sentdex
+
+Using PostGreSQL as Django DB: https://docs.djangoproject.com/en/3.1/ref/databases/#postgresql-notes
