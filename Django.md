@@ -2,7 +2,7 @@
 2. Run the server and check on local host `python manage.py runserver`
 3. Create an app `python manage.py startapp polls`
 
-> _"What’s the difference between a project and an app? An app is a Web application that does something – e.g., a Weblog system, a database of public records or a small poll app. A project is a collection of configuration and apps for a particular website. A project can contain multiple apps. An app can be in multiple projects."_
+> What’s the difference between a project and an app? An app is a Web application that does something – e.g., a Weblog system, a database of public records or a small poll app. A project is a collection of configuration and apps for a particular website. A project can contain multiple apps. An app can be in multiple projects.
 
 4. Create a view for polls app at .../testsite/polls/views.py 
 5. Add the view to the urlpatterns of the app at .../testsite/polls/urls.py 
@@ -21,6 +21,8 @@ _(For the actual project PosGreSQL will be used but for test purposes sqllite3, 
 
 > By running `makemigrations`, you’re telling Django that you’ve made some changes to your models and that you’d like the changes to be stored as a migration. Migrations are how Django stores changes to the models. You can read the migration for the new model; it’s the file polls/migrations/0001_initial.py. 
 
+12. Make the SQL migration `python manage.py sqlmigrate polls 0001`. 
+13. Migrate the changes to the database `python manage.py migrate`
 
 
 _*All quotes are from Django's "Writing your first Django app"_
