@@ -1,3 +1,5 @@
+## Creating a Basic Project and  Application 
+
 1. Create a project `django-admin startproject testsite`
 2. Run the server and check on local host `python manage.py runserver`
 3. Create an app `python manage.py startapp polls`
