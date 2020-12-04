@@ -8,6 +8,7 @@ Pymongo: https://pymongo.readthedocs.io/en/stable/tutorial.html#
 
 Python Basics: https://www.mongodb.com/blog/post/getting-started-with-python-and-mongodb
 
+
 ## Django
 Official Tutorial: https://docs.djangoproject.com/en/3.1/intro/tutorial01/
 
@@ -16,3 +17,7 @@ Video Playlist: https://www.youtube.com/watch?v=FNQxxpM1yOs&list=PLQVvvaa0QuDeA0
 Using PostGreSQL as Django DB: https://docs.djangoproject.com/en/3.1/ref/databases/#postgresql-notes
 
 Database API: https://docs.djangoproject.com/en/3.1/topics/db/queries/
+
+
+## HTML
+Basics: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started#Anatomy_of_an_HTML_document
