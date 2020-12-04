@@ -26,7 +26,14 @@ _(For the actual project PosGreSQL will be used but for test purposes sqllite3, 
 12. Make the SQL migration `python manage.py sqlmigrate polls 0001`. 
 13. Migrate the changes to the database `python manage.py migrate`
 
-
 _*All quotes are from Django's "Writing your first Django app"_
 
+***
 
+* To control app from the admin page, add the following to admin.py of the app.
+
+`from django.contrib import admin`
+
+`from .models import Question`
+
+`admin.site.register(Question)`
