@@ -1,4 +1,5 @@
 ## Twitter API
+Tweepy API Documentation: http://docs.tweepy.org/en/latest/api.html
 
 WOEIDs: https://www.findmecity.com/index.html (Global: 1)
 
