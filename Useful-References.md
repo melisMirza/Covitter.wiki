@@ -24,3 +24,6 @@ Database API: https://docs.djangoproject.com/en/3.1/topics/db/queries/
 
 ## HTML
 Basics: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started#Anatomy_of_an_HTML_document
+
+## PostGreSQL
+Tutorial: https://www.postgresqltutorial.com/
