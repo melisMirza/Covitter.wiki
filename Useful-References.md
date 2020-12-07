@@ -27,3 +27,5 @@ Basics: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML
 
 ## PostGreSQL
 Tutorial: https://www.postgresqltutorial.com/
+
+Python connection: https://www.postgresqltutorial.com/postgresql-python/connect/
