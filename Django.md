@@ -37,3 +37,13 @@ _*All quotes are from Django's "Writing your first Django app"_
 `from .models import Question`
 
 `admin.site.register(Question)`
+
+
+***
+## Creating Users For The Application
+
+To create users, instead of keeping them in a table at the database, Django's own libraries and authentication system may be used. Instead of using a model, forms can be used. 
+
+Detailed information can be found on Django documentation:
+* Using the Django authentication system: https://docs.djangoproject.com/en/3.1/topics/auth/default/
+* django.contrib.auth: https://docs.djangoproject.com/en/3.1/ref/contrib/auth/#django.contrib.auth.models.User
