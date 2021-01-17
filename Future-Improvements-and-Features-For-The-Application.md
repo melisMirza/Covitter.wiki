@@ -17,6 +17,11 @@ There are some further work that can be done with the project. Below are some su
 * Currently, only display of data is possible. Exporting the results in json or PDF formats can be made available to user.
 
 
+## Entities
+
+* A link to relevant Wikipedia page could be added.
+
+
 ## Concurrency Graph
 
 * Currently the graph is only an image and one cannot understand much of the topology by looking at it. Front-end can be improved to make the graph interactive to the user, like in Gephy.
