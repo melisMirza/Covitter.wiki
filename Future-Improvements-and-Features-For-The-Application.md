@@ -24,4 +24,4 @@ There are some further work that can be done with the project. Below are some su
 
 ## Concurrency Graph
 
-* Currently the graph is only an image and one cannot understand much of the topology by looking at it. Front-end can be improved to make the graph interactive to the user, like in Gephy.
+* Currently the graph is not shown, only the results of the analysis are displayed. Front-end can be improved to make the graph interactive to the user, like in Gephy.
