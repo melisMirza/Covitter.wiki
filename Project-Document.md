@@ -1,2 +1,2 @@
 
-Detailed project documentation and manuals can be found [here](https://github.com/melisMirza/SWE573_project/blob/main/Covitter_ProjectReport.pdf).
+Detailed project documentation and manuals can be found [here](https://github.com/melisMirza/SWE573_project/blob/main/%5BSwe573_2020Fall%5D%5BFinal%20Project%20Report%5D%20Mirza%2C%20Merve%20Melis.pdf).
